@@ -25,11 +25,11 @@ Arquitetura local-first de alta performance para engenharia de software aut&ocir
 ## &bull; Telemetria & Benchmarks Reais
 
 <p align="center">
-  <img src="https://githubusercontent.com" alt="Certificação Espelho Global 10/10 PASS" width="88%" />
+  <img src="./global_mirror_chart.png" alt="Certificação Espelho Global 10/10 PASS" width="88%" />
 </p>
 
 <br/>
 
 <p align="center">
-  <img src="https://githubusercontent.com" alt="Benchmarks de Latência e Throughput Strata OS" width="88%" />
+  <img src="./benchmark_charts.png" alt="Benchmarks de Latência e Throughput Strata OS" width="88%" />
 </p>
