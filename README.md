@@ -5,7 +5,7 @@
 
 [![GitHub](https://img.shields.io/badge/GitHub-darlanmartine-181717?style=for-the-badge&logo=github)](https://github.com/darlanmartine)
 [![Strata OS](https://img.shields.io/badge/Strata_OS-10%2F10_PASS-00C853?style=for-the-badge)](https://github.com)
-[![LGPD Ready](https://img.shields.io/badge/Zero--Trust-LGPD_HMAC--SHA256-0078D4?style=for-the-badge)](#)
+[![LGPD Ready](https://img.shields.io/badge/Zero_Trust-LGPD_0.1ms-0078D4?style=for-the-badge)](#)
 
 </div>
 
