@@ -1,4 +1,4 @@
-﻿# Darlan Martins Morais
+# Darlan Martins Morais
 ### AI Systems Engineer | Neuro-Symbolic Architecture | Local-First & Zero-Trust AI
 [![GitHub](https://img.shields.io/badge/GitHub-darlanmartine-181717?style=for-the-badge&logo=github)](https://github.com/darlanmartine)
 [![Strata](https://img.shields.io/badge/Strata_OS-10%2F10_PASS-00C853?style=for-the-badge)](https://github.com/darlanmartine/opencode-hybrid-windows)
@@ -15,6 +15,9 @@ Engenharia de software aut&ocirc;noma local-first, auditoria AppSec determin&iac
 - **Gateway (:4000):** Cache sem&acirc;ntico em 1.91 ms, c&oacute;digo validado por AST em 2.28 s e 8x concorr&ecirc;ncia GPU.
 - **Escudo LGPD:** Sanitiza&ccedil;&atilde;o PII em 0.1 ms com trilha criptogr&aacute;fica HMAC-SHA256.
 ---
+## Proof-of-Compliance CI Gate
+[![Strata Proof Gate](https://github.com/darlanmartine/opencode-hybrid-windows/actions/workflows/strata_proof_gate.yml/badge.svg)](https://github.com/darlanmartine/opencode-hybrid-windows/actions/workflows/strata_proof_gate.yml)
+
 ## Telemetry & Benchmarks
 ![Performance Benchmark](./performance_benchmark.png)
 ![AegisFlow Benchmarks](./benchmark_charts.png)
