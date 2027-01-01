@@ -3,7 +3,7 @@
 # Darlan Martins Morais
 ### AI Systems Engineer &bull; Neuro-Symbolic Architecture &bull; Local-First & Zero-Trust AI
 
-[![GitHub](https://shields.io)](https://github.com)
+[![GitHub](https://shields.io)](https://github.com/darlanmartine)
 [![Strata OS](https://shields.io)](https://github.com)
 [![LGPD Ready](https://shields.io)](#)
 
@@ -11,7 +11,7 @@
 
 ---
 
-## &bull; Strata Neuro-Symbolic Hybrid OS
+## &bull; [Strata Neuro-Symbolic Hybrid OS](https://github.com)
 
 Arquitetura local-first de alta performance para engenharia de software aut&ocirc;noma, auditoria AppSec determin&iacute;stica e conformidade LGPD em hardware de consumo (**AMD Ryzen 5 5500X3D + Radeon RX 6750 XT**).
 
@@ -25,11 +25,11 @@ Arquitetura local-first de alta performance para engenharia de software aut&ocir
 ## &bull; Telemetria & Benchmarks Reais
 
 <p align="center">
-  <img src="./global_mirror_chart.png" alt="Certificação Espelho Global 10/10 PASS" width="88%" />
+  <img src="https://githubusercontent.com" alt="Certificação Espelho Global 10/10 PASS" width="88%" />
 </p>
 
 <br/>
 
 <p align="center">
-  <img src="./benchmark_charts.png" alt="Benchmarks de Latência e Throughput Strata OS" width="88%" />
+  <img src="https://githubusercontent.com" alt="Benchmarks de Latência e Throughput Strata OS" width="88%" />
 </p>
