@@ -3,9 +3,9 @@
 # Darlan Martins Morais
 ### AI Systems Engineer &bull; Neuro-Symbolic Architecture &bull; Local-First & Zero-Trust AI
 
-[![GitHub](https://shields.ioGitHub-darlanmartine-181717?style=for-the-badge&logo=github)](https://github.com/darlanmartine)
-[![Strata OS](https://shields.ioStrata_OS-10%2F10_PASS-00C853?style=for-the-badge)](https://github.com)
-[![LGPD Ready](https://shields.ioZero--Trust-LGPD_%26_HMAC-0078D4?style=for-the-badge)](#)
+[![GitHub](https://img.shields.io/badge/GitHub-darlanmartine-181717?style=for-the-badge&logo=github)](https://github.com/darlanmartine)
+[![Strata OS](https://img.shields.io/badge/Strata_OS-10%2F10_PASS-00C853?style=for-the-badge)](https://github.com)
+[![LGPD Ready](https://img.shields.io/badge/Zero--Trust-LGPD_%26_HMAC-0078D4?style=for-the-badge)](#)
 
 </div>
 
