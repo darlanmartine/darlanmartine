@@ -1,55 +1,35 @@
-<div align="center">
+﻿<div align="center">
 
-# 👋 Hi, I'm Darlan Martins Morais
-### AI Infrastructure & Python Automation Engineer | Local-First LLMs, Zero-Trust Security & Neuro-Symbolic Systems
+# Darlan Martins Morais
+### AI Systems Engineer &bull; Neuro-Symbolic Architecture &bull; Local-First & Zero-Trust AI
 
-[![GitHub](https://img.shields.io/badge/GitHub-darlanmartine-181717?style=for-the-badge&logo=github)](https://github.com/darlanmartine)
-[![Email](https://img.shields.io/badge/Email-darlanmartine%40gmail.com-2563EB?style=for-the-badge&logo=gmail)](mailto:darlanmartine@gmail.com)
+[![GitHub](https://shields.io)](https://github.com)
+[![Strata OS](https://shields.io)](https://github.com)
+[![LGPD Ready](https://shields.io)](#)
 
 </div>
 
 ---
 
-### 🚀 Flagship Project: [Strata Neuro-Symbolic Hybrid OS](https://github.com/darlanmartine/opencode-hybrid-windows)
+## &bull; Strata Neuro-Symbolic Hybrid OS
 
-I architect **production-grade, zero-bloat AI infrastructure** combining local GPU inference with deterministic guardrails (`ast.parse()`, strict `GBNF JSON`, `LGPD/PII` redaction, and `HMAC-SHA256` cryptographic audit ledgers).
+Arquitetura local-first de alta performance para engenharia de software aut&ocirc;noma, auditoria AppSec determin&iacute;stica e conformidade LGPD em hardware de consumo (**AMD Ryzen 5 5500X3D + Radeon RX 6750 XT**).
 
-- **Warm Prefix / LRU Cache:** `1.91 ms / req` average throughput (`15x` burst verified)
-- **Zero-Trust PII / LGPD Shield:** `0.1 ms` redaction before network routing + `HMAC-SHA256`
-- **Symbolic Command Guardrail:** `HTTP 403` deterministic blocking against destructive commands
-- **Production Python Codegen:** `2.28s` syntax-verified via `ast.parse()` & isolated sandbox
-- **Strict Nested JSON (`GBNF`):** `4.8s ? 6.0s` schema-enforced offline document extraction
-- **8x Concurrent GPU Stress:** `5.10s` (`8/8 OK`) via thread-safe double-checked GPU mutex lock
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/darlanmartine/opencode-hybrid-windows/main/projects/global_certification/global_mirror_chart.png" alt="Strata Global Mirror Certification Benchmarks" width="92%"/>
-</div>
+- **Gateway OpenAI-Compat&iacute;vel (`:4000`):** Cache sem&acirc;ntico em **1.91 ms**, gera&ccedil;&atilde;o de c&oacute;digo validada por AST em **2.28 s** e **8x** de concorr&ecirc;ncia em GPU.
+- **Escudo Zero-Trust & LGPD:** Sanitiza&ccedil;&atilde;o PII em **0.1 ms** com trilha de auditoria criptogr&aacute;fica **HMAC-SHA256**.
+- **Su&iacute;te Integrada (`strata` CLI):** **Strata Sentinel v2.0** (AppSec + Auto-Patch AST), **DocVault**, **AegisFlow** e **IdeaForge v2.0**.
+- **Certifica&ccedil;&atilde;o Espelho Global:** **10/10 PASS** em stress tests de lat&ecirc;ncia, seguran&ccedil;a e estabilidade.
 
 ---
 
-### 🧩 Ecosystem & Open-Source Modules
+## &bull; Telemetria & Benchmarks Reais
 
-* **[⚡ Strata Hybrid Gateway](https://github.com/darlanmartine/opencode-hybrid-windows):** OpenAI-compatible local/hybrid proxy (`127.0.0.1:4000/v1`) with 3-tier hardware scaling and 1-line Windows setup.
-* **[🛡️ Strata Sentinel v2.0](https://github.com/darlanmartine/opencode-hybrid-windows/tree/main/projects/strata_sentinel):** Autonomous AppSec scanner with secret detection, GPU audit, `ast.parse()` auto-patching, and signed PDF export.
-* **[💼 Strata AegisFlow](https://github.com/darlanmartine/opencode-hybrid-windows/tree/main/projects/aegisflow_benchmark):** FinOps & LGPD compliance pipeline for automated contract extraction.
-* **[📄 Strata DocVault](https://github.com/darlanmartine/opencode-hybrid-windows/blob/main/src/doc_vault.py):** Offline PDF parser & PII auditor with tamper-evident receipts.
-* **[🧠 Strata IdeaForge & Knowledge Swarm](https://github.com/darlanmartine/opencode-hybrid-windows/tree/main/projects/strata_ideaforge):** Multi-agent recursive cognitive studio with local SQLite episodic RAG memory.
+<p align="center">
+  <img src="./global_mirror_chart.png" alt="Certificação Espelho Global 10/10 PASS" width="88%" />
+</p>
 
----
+<br/>
 
-### 🛠️ Core Tech Stack
-
-![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?style=flat-square&logo=python&logoColor=white)
-![Vulkan](https://img.shields.io/badge/GPU-Vulkan%20%2F%20CUDA-AC162C?style=flat-square&logo=vulkan&logoColor=white)
-![SQLite](https://img.shields.io/badge/Memory-SQLite%20RAG-003B57?style=flat-square&logo=sqlite&logoColor=white)
-![Docker](https://img.shields.io/badge/Container-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Zero-Trust](https://img.shields.io/badge/Security-Zero--Trust%20%2F%20HMAC--SHA256-059669?style=flat-square)
-![PyPI](https://img.shields.io/badge/Packaging-PEP%20639%20CLI-7C3AED?style=flat-square)
-
----
-
-### 🤝 Open to Work & Collaboration (Remote Worldwide / Bras?lia-DF, Brazil)
-
-* **Roles:** AI Infrastructure Engineer ? Python Automation Developer ? LLM Tooling & AppSec Engineer
-* **B2B Consulting:** Local-First Private AI Deployments, Document Automation & LGPD Compliance Pipelines
-* **Direct Contact:** `darlanmartine@gmail.com` ? **Pix (Brazil):** `f78e8393-3aa6-44e1-a6a8-800b90468755`
+<p align="center">
+  <img src="./benchmark_charts.png" alt="Benchmarks de Latência e Throughput Strata OS" width="88%" />
+</p>
