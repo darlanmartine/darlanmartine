@@ -5,7 +5,7 @@
 
 [![GitHub](https://img.shields.io/badge/GitHub-darlanmartine-181717?style=for-the-badge&logo=github)](https://github.com/darlanmartine)
 [![Strata OS](https://img.shields.io/badge/Strata_OS-10%2F10_PASS-00C853?style=for-the-badge)](https://github.com)
-[![LGPD Ready](https://img.shields.io/badge/Zero--Trust-LGPD_%26_HMAC-0078D4?style=for-the-badge)](#)
+[![LGPD Ready](https://img.shields.io/badge/Zero--Trust-LGPD_HMAC--SHA256-0078D4?style=for-the-badge)](#)
 
 </div>
 
@@ -25,11 +25,11 @@ Arquitetura local-first de alta performance para engenharia de software aut&ocir
 ## &bull; Telemetria & Benchmarks Reais
 
 <p align="center">
-  <img src="./global_mirror_chart.png" alt="Certificação Espelho Global 10/10 PASS" width="88%" />
+  <img src="./performance_benchmark.png" alt="Performance Benchmark Strata OS" width="88%" />
 </p>
 
 <br/>
 
 <p align="center">
-  <img src="./benchmark_charts.png" alt="Benchmarks de Latência e Throughput Strata OS" width="88%" />
+  <img src="./benchmark_charts.png" alt="Benchmarks de Latência e Throughput AegisFlow" width="88%" />
 </p>
