@@ -1,0 +1,8 @@
+﻿.strata_vault/
+*.dpapi
+*.db
+*.sqlite
+b2b_dossiers/
+signed_b2b_dossiers/
+*.proof.json
+b2b_compliance_dossier.html
