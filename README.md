@@ -1,27 +1,17 @@
-# Darlan Martins Morais
-### AI Systems Engineer | Neuro-Symbolic Architecture | Local-First & Zero-Trust AI
+﻿# Darlan Martins Morais
 
-[![GitHub](https://img.shields.io/badge/GitHub-darlanmartine-181717?style=for-the-badge&logo=github)](https://github.com/darlanmartine)
-[![Strata](https://img.shields.io/badge/Strata_Sovereign-v2.0.0-00C853?style=for-the-badge)](https://github.com/darlanmartine/opencode-hybrid-windows/releases/tag/v2.0.0-sovereign)
-[![Verifier](https://img.shields.io/badge/Web_Crypto-Ed25519_Verifier-0284C7?style=for-the-badge)](https://darlanmartine.github.io/opencode-hybrid-windows/verify.html)
-[![Whitepaper](https://img.shields.io/badge/Whitepaper-Sub--6ms_AI_Security-7C3AED?style=for-the-badge)](https://github.com/darlanmartine/opencode-hybrid-windows/blob/main/STRATA_V2_WHITEPAPER.md)
+**Engenheiro de Sistemas de IA & Privacidade Corporativa (LGPD / GDPR / HIPAA)**  
+Criador do **Strata Privacy Shield** — Arquitetura *Zero-Upload* para uso seguro de Inteligência Artificial em documentos confidenciais.
 
----
+Brasília / Águas Lindas de Goiás, Brasil
 
-## Featured Production Systems
-- **[opencode-hybrid-windows](https://github.com/darlanmartine/opencode-hybrid-windows)** — Local-first Neuro-Symbolic AI gateway (:4000) & **Strata Sovereign v2.0** (2.91–5.63 ms MCP JSON-RPC Firewall, runtime Zero-Egress TCP Socket Trap, Best-of-N Sandbox Reasoner, and hardware-backed Ed25519 + Merkle receipts).
-- **[Technical Whitepaper & Benchmarks](https://github.com/darlanmartine/opencode-hybrid-windows/blob/main/STRATA_V2_WHITEPAPER.md)** — Reproducible comparative benchmarks (8/8 adversarial attacks blocked, 3/3 sandbox-verified code tasks) vs. neural guardrails and cloud proxies.
-- **[aegis-vault-auditor](https://github.com/darlanmartine/aegis-vault-auditor)** — Cryptographic compliance auditor and tamper-evident receipt verifier for regulated AI workflows.
-- **[leadforge-studio](https://github.com/darlanmartine/leadforge-studio)** — Automated B2B intelligence engine generating signed Ed25519 compliance dossiers for enterprise outreach.
+## Produto Principal: Strata Privacy Shield v8.0
+Software desktop multiplataforma (**Windows, macOS e Linux**) que oculta CPFs, CNPJs, nomes e valores localmente antes de usar IA, restaura documentos prontos em Word/PDF e aplica tarja preta física irrecuperável em PDFs.
 
----
-
-## Live CI & Cryptographic Proof Gates
-[![Strata Proof Gate](https://github.com/darlanmartine/opencode-hybrid-windows/actions/workflows/strata_proof_gate.yml/badge.svg)](https://github.com/darlanmartine/opencode-hybrid-windows/actions/workflows/strata_proof_gate.yml) [![Strata Sovereign v2.0 CI](https://github.com/darlanmartine/opencode-hybrid-windows/actions/workflows/strata_sovereign_ci.yml/badge.svg)](https://github.com/darlanmartine/opencode-hybrid-windows/actions/workflows/strata_sovereign_ci.yml)
-
----
-
-## Sovereign v2.0 Benchmarks & Telemetry
-![Market Latency Comparison](https://raw.githubusercontent.com/darlanmartine/opencode-hybrid-windows/main/assets/market_latency_comparison.png)
-![Adversarial Zero-Trust Defense](https://raw.githubusercontent.com/darlanmartine/opencode-hybrid-windows/main/assets/adversarial_v2_benchmark.png)
-![Performance Benchmark](./performance_benchmark.png)
+## Guia Rápido de Utilização dos Projetos
+| Projeto | Descrição | Como Utilizar |
+| :--- | :--- | :--- |
+| **opencode-hybrid-windows** | **Strata Privacy Shield v8.0:** Blindagem LGPD/GDPR offline, OCR neural e tarja preta física em PDF. | Acesse a aba **Releases** do repositório para baixar o `.exe` ou rode `python StrataBlindagem_Final.py`. |
+| **aegis-vault-auditor** | Auditor criptográfico e verificação de recibos invioláveis para fluxos de IA. | Clone o repositório e execute o auditor via Python 3.10+. |
+| **leadforge-studio** | Inteligência B2B automatizada com dossiês assinados para prospecção corporativa. | Execute o script principal em Python para gerar relatórios. |
+| **landing-page-resposiva** | Página comercial responsiva para apresentação de produtos digitais e SaaS. | Abra o arquivo `index.html` no navegador ou publique no GitHub Pages. |
